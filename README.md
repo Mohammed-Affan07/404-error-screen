@@ -50,8 +50,6 @@ LostFlight is built using simple and powerful web technologies.
 - **HTML5** — Structuring the website and its content.
 - **CSS3** — Styling, animations, backgrounds, and visual effects.
 - **JavaScript** — Interactive elements, game logic, navigation, and user interactions.
-- **Google Fonts (Nunito)** — Clean and friendly typography.
-
 ---
 
 ## 📂 Project Structure
@@ -133,7 +131,7 @@ https://github.com/Mohammed-Affan07/404-error-screen
 
 **Project:** LostFlight — A Dreamy 404 Adventure
 
-**GitHub Repository Owner:** Mohammed Affan
+**Team name:** Apex Trio
 
 **Created for:** 404 Hackathon
 
