@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LostFlight | 404 - Lost in Space</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="stars-background" id="stars"></div>
+
+    <div class="moon"></div>
+
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+    <div class="cloud cloud-three"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            ✦ LostFlight<span>.</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#adventure">Adventure</a>
+            <a href="#help">Help</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+            ☀️
+        </button>
+
+    </header>
+
+    <!-- MAIN 404 SECTION -->
+    <main class="hero">
+
+        <section class="error-content">
+
+            <p class="error-label">OOPS! YOU'RE OFF COURSE</p>
+
+            <h1 id="secret404">404</h1>
+
+            <h2>Looks like you've drifted away!</h2>
+
+            <p class="error-description">
+                The page you're looking for has disappeared into
+                the stars. Don't worry, our little ghost will
+                help you find your way back.
+            </p>
+
+            <!-- GHOST -->
+            <div class="ghost-container">
+
+                <div class="ghost-message" id="ghostMessage">
+                    Hello, little wanderer! Need some help? ♡
+                </div>
+
+                <div class="ghost" id="ghost"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Talk to the ghost">
+
+                    <div class="ghost-face">
+                        <span class="eye eye-left"></span>
+                        <span class="eye eye-right"></span>
+                        <span class="mouth"></span>
+                        <span class="cheek cheek-left"></span>
+                        <span class="cheek cheek-right"></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- HOME BUTTON -->
+            <a href="index.html" class="home-button" id="homeButton">
+    ← Take Me Home
+</a>
+
+            <p class="small-note">
+                Don't worry. Every lost explorer finds their way home. ✨
+            </p>
+
+        </section>
+
+        <!-- ADVENTURE -->
+        <section class="adventure" id="adventure">
+
+            <h2>A Little Adventure?</h2>
+
+            <p>
+                While you're here, collect three hidden stars
+                to unlock a little surprise!
+            </p>
+
+            <div class="star-field">
+
+                <button class="collect-star star-one" aria-label="Collect star 1">
+                    ⭐
+                </button>
+
+                <button class="collect-star star-two" aria-label="Collect star 2">
+                    ⭐
+                </button>
+
+                <button class="collect-star star-three" aria-label="Collect star 3">
+                    ⭐
+                </button>
+
+            </div>
+
+            <div class="star-counter">
+                Stars collected:
+                <span id="starCount">0</span> / 3
+            </div>
+
+            <!-- TREASURE -->
+            <div id="treasure" class="treasure">
+
+                <div class="treasure-icon">🎁</div>
+
+                <h3>You found the treasure!</h3>
+
+                <p>
+                    You're a wonderful little explorer.
+                    Keep shining! ✨
+                </p>
+
+                <button id="restartButton" class="restart-button">
+                    Play Again ↻
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- HELP -->
+        <section class="hint-box" id="help">
+
+            <div class="hint-icon">💡</div>
+
+            <div>
+                <h3>A little hint</h3>
+                <p>
+                    Click the floating ghost to hear what it has
+                    to say. Explore the page and discover its secrets!
+                </p>
+            </div>
+
+        </section>
+
+        <!-- SECRET SURPRISE -->
+        <div id="secretSurprise" class="secret-surprise">
+            <span>💖</span>
+            <p>You found a secret! You're amazing, explorer!</p>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Made with ♡ and a little stardust</p>
+        <p>© 2026 LostFlight</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

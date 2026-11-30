@@ -1,0 +1,919 @@
+
+/* ==========================================
+   LOSTFLIGHT - 404 ADVENTURE
+   COMPLETE FINAL STYLESHEET
+   ========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #111027;
+    color: #fff;
+    overflow-x: hidden;
+    transition: background 0.4s, color 0.4s;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* ==========================================
+   BACKGROUND
+   ========================================== */
+
+body {
+    background:
+        radial-gradient(ellipse at 75% 20%, #39305e 0%, transparent 40%),
+        linear-gradient(135deg, #17142f, #252047 55%, #17152f);
+    min-height: 100vh;
+}
+
+.stars-background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.background-star {
+    position: absolute;
+    color: #fff1c9;
+    animation: twinkle 3s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+.moon {
+    position: fixed;
+    top: 110px;
+    right: 10%;
+    width: 75px;
+    height: 75px;
+    background: #fff1c9;
+    border-radius: 50%;
+    box-shadow: 0 0 35px #fff1c966;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.cloud {
+    position: fixed;
+    width: 150px;
+    height: 40px;
+    background: #aaa2d6;
+    opacity: 0.12;
+    border-radius: 50px;
+    filter: blur(3px);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.cloud::before,
+.cloud::after {
+    content: "";
+    position: absolute;
+    background: inherit;
+    border-radius: 50%;
+}
+
+.cloud::before {
+    width: 70px;
+    height: 70px;
+    top: -35px;
+    left: 25px;
+}
+
+.cloud::after {
+    width: 60px;
+    height: 60px;
+    top: -25px;
+    right: 20px;
+}
+
+.cloud-one {
+    top: 35%;
+    left: -45px;
+    animation: cloudFloat 18s infinite alternate ease-in-out;
+}
+
+.cloud-two {
+    top: 75%;
+    right: -45px;
+    transform: scale(1.4);
+    animation: cloudFloat 22s infinite alternate-reverse ease-in-out;
+}
+
+.cloud-three {
+    top: 90%;
+    left: 20%;
+    transform: scale(0.8);
+    animation: cloudFloat 20s infinite alternate ease-in-out;
+}
+
+@keyframes cloudFloat {
+    from {
+        margin-left: -10px;
+    }
+
+    to {
+        margin-left: 35px;
+    }
+}
+
+/* ==========================================
+   NAVBAR
+   ========================================== */
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 22px 35px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: relative;
+    z-index: 5;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #f9a9d1;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #d3cce9;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffb9dc;
+}
+
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #ffffff30;
+    background: #ffffff12;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.theme-toggle:hover {
+    transform: rotate(20deg) scale(1.1);
+}
+
+/* ==========================================
+   MAIN HERO
+   ========================================== */
+
+.hero {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 55px 25px 45px;
+    text-align: center;
+}
+
+.error-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.error-label {
+    display: inline-block;
+    padding: 9px 18px;
+    background: #ffffff12;
+    border: 1px solid #ffffff20;
+    border-radius: 30px;
+    color: #f6b7d8;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+#secret404 {
+    font-size: clamp(100px, 17vw, 175px);
+    line-height: 1;
+    font-weight: 900;
+    letter-spacing: -8px;
+
+    background: linear-gradient(
+        110deg,
+        #f6a9d0,
+        #c4a5ff,
+        #91c8ff
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(0 10px 25px #c4a5ff30);
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.3s;
+}
+
+#secret404:hover {
+    transform: scale(1.04);
+}
+
+.error-content h2 {
+    font-size: clamp(25px, 4vw, 38px);
+    font-weight: 900;
+    margin-top: 8px;
+}
+
+.error-description {
+    max-width: 580px;
+    color: #c1bad7;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 16px auto 0;
+}
+
+/* ==========================================
+   GHOST
+   ========================================== */
+
+.ghost-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 35px;
+}
+
+.ghost-message {
+    background: #ffffffed;
+    color: #4a3c66;
+    padding: 12px 20px;
+    border-radius: 20px 20px 20px 4px;
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px #0002;
+    position: relative;
+    z-index: 2;
+    max-width: 90%;
+}
+
+.ghost {
+    width: 125px;
+    height: 135px;
+    position: relative;
+    background: linear-gradient(145deg, #fff, #e9dcff);
+    border-radius: 75px 75px 20px 20px;
+    box-shadow: 0 0 45px #e6c9ff55;
+    cursor: pointer;
+    animation: ghostFloat 3s ease-in-out infinite;
+    outline: none;
+}
+
+.ghost::before,
+.ghost::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    width: 43px;
+    height: 23px;
+    background: #e9dcff;
+    border-radius: 50% 50% 0 0;
+}
+
+.ghost::before {
+    left: 0;
+}
+
+.ghost::after {
+    right: 0;
+}
+
+.ghost-face {
+    position: absolute;
+    top: 48px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+.eye {
+    width: 9px;
+    height: 13px;
+    background: #39304f;
+    border-radius: 50%;
+    animation: blink 4s infinite;
+}
+
+@keyframes blink {
+    0%, 44%, 48%, 100% {
+        transform: scaleY(1);
+    }
+
+    46% {
+        transform: scaleY(0.1);
+    }
+}
+
+.mouth {
+    position: absolute;
+    top: 20px;
+    left: 60px;
+    width: 7px;
+    height: 7px;
+    border: 2px solid #39304f;
+    border-top: 0;
+    border-radius: 0 0 50% 50%;
+}
+
+.cheek {
+    position: absolute;
+    top: 19px;
+    width: 14px;
+    height: 7px;
+    background: #f5a9c9;
+    border-radius: 50%;
+}
+
+.cheek-left {
+    left: 28px;
+}
+
+.cheek-right {
+    right: 28px;
+}
+
+@keyframes ghostFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(3deg);
+    }
+}
+
+.ghost.bounce {
+    animation: ghostBounce 0.55s ease;
+}
+
+@keyframes ghostBounce {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+
+    40% {
+        transform: translateY(-22px) scale(1.08);
+    }
+
+    70% {
+        transform: translateY(3px) scale(0.96);
+    }
+}
+
+/* ==========================================
+   HOME BUTTON
+   ========================================== */
+
+.home-button {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 15px 30px;
+
+    border-radius: 35px;
+    text-decoration: none;
+
+    color: #211a3c;
+    font-weight: 900;
+    font-size: 16px;
+
+    background: linear-gradient(
+        100deg,
+        #ed9fc9,
+        #b6a2f5
+    );
+
+    box-shadow: 0 8px 25px #d79eea35;
+    transition: 0.3s;
+}
+
+.home-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px #d79eea55;
+}
+
+.small-note {
+    color: #aaa2c6;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* ==========================================
+   ADVENTURE SECTION
+   ========================================== */
+
+.adventure {
+    max-width: 760px;
+    margin: 65px auto 0;
+    padding: 35px 25px;
+
+    background: #ffffff0b;
+    border: 1px solid #ffffff18;
+    border-radius: 30px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    text-align: center;
+}
+
+.adventure h2 {
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.adventure > p {
+    color: #c1bad7;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 10px;
+}
+
+/* STAR FIELD */
+
+.star-field {
+    min-height: 125px;
+    max-width: 470px;
+    margin: 25px auto 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.collect-star {
+    border: none;
+    background: #ffffff12;
+    border: 1px solid #ffffff20;
+    border-radius: 20px;
+
+    width: 75px;
+    height: 75px;
+
+    font-size: 35px;
+    cursor: pointer;
+
+    transition: 0.3s;
+    animation: starFloat 2.5s ease-in-out infinite;
+}
+
+.collect-star:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.collect-star:nth-child(3) {
+    animation-delay: 0.8s;
+}
+
+@keyframes starFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.collect-star:hover {
+    background: #ffffff25;
+    box-shadow: 0 0 25px #ffe29b55;
+    transform: scale(1.1);
+}
+
+.collect-star.collected {
+    opacity: 0.3;
+    filter: grayscale(1);
+    cursor: default;
+    animation: none;
+    transform: scale(0.85);
+}
+
+.star-counter {
+    color: #e8dff8;
+    font-size: 15px;
+    font-weight: 800;
+    margin-top: 12px;
+}
+
+#starCount {
+    color: #ffb9dc;
+    font-size: 20px;
+    margin: 0 4px;
+}
+
+/* ==========================================
+   TREASURE
+   ========================================== */
+
+.treasure {
+    display: none;
+    margin: 30px auto 0;
+    padding: 25px;
+
+    max-width: 450px;
+
+    background: #ffffff12;
+    border: 1px solid #f9b7d555;
+    border-radius: 22px;
+
+    animation: treasureAppear 0.6s ease;
+}
+
+.treasure.show {
+    display: block;
+}
+
+@keyframes treasureAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.treasure-icon {
+    font-size: 48px;
+    animation: treasureFloat 2s infinite ease-in-out;
+}
+
+@keyframes treasureFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-8px) rotate(5deg);
+    }
+}
+
+.treasure h3 {
+    margin-top: 12px;
+    font-size: 22px;
+    color: #ffc1dd;
+}
+
+.treasure p {
+    color: #d3cce9;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 8px;
+}
+
+.restart-button {
+    margin-top: 20px;
+    padding: 11px 23px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: linear-gradient(
+        100deg,
+        #ed9fc9,
+        #b6a2f5
+    );
+
+    color: #211a3c;
+    font-weight: 900;
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.restart-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #d79eea45;
+}
+
+/* ==========================================
+   HINT BOX
+   ========================================== */
+
+.hint-box {
+    max-width: 760px;
+    margin: 25px auto 0;
+    padding: 22px 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    text-align: left;
+
+    background: #ffffff0b;
+    border: 1px solid #ffffff15;
+    border-radius: 22px;
+}
+
+.hint-icon {
+    font-size: 32px;
+}
+
+.hint-box h3 {
+    font-size: 16px;
+    color: #ffc1dd;
+    margin-bottom: 5px;
+}
+
+.hint-box p {
+    color: #bcb3d3;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   SECRET SURPRISE
+   ========================================== */
+
+.secret-surprise {
+    display: none;
+    max-width: 420px;
+    margin: 30px auto 0;
+    padding: 22px;
+
+    background: #f7c5df18;
+    border: 1px solid #f7c5df55;
+    border-radius: 22px;
+
+    animation: treasureAppear 0.6s ease;
+}
+
+.secret-surprise.show {
+    display: block;
+}
+
+.secret-surprise span {
+    font-size: 38px;
+}
+
+.secret-surprise p {
+    color: #ffc1dd;
+    font-weight: 900;
+    margin-top: 10px;
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+footer {
+    max-width: 1100px;
+    margin: 55px auto 0;
+    padding: 25px 30px;
+
+    border-top: 1px solid #ffffff15;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #a9a1c4;
+    font-size: 13px;
+}
+
+/* ==========================================
+   DAY THEME
+   ========================================== */
+
+body.day-mode {
+    background: linear-gradient(
+        135deg,
+        #f7e9ff,
+        #dce9ff
+    );
+
+    color: #42335d;
+}
+
+body.day-mode .background-star {
+    color: #8b78b5;
+}
+
+body.day-mode .moon {
+    background: #ffe5a6;
+    box-shadow: 0 0 50px #ffe5a680;
+}
+
+body.day-mode .navbar .logo,
+body.day-mode nav a {
+    color: #55436f;
+}
+
+body.day-mode nav a:hover {
+    color: #c16caa;
+}
+
+body.day-mode .theme-toggle {
+    background: #ffffffb0;
+    border-color: #d9c8eb;
+}
+
+body.day-mode .error-content h2 {
+    color: #42335d;
+}
+
+body.day-mode .error-description,
+body.day-mode .adventure > p,
+body.day-mode .small-note,
+body.day-mode footer {
+    color: #75658e;
+}
+
+body.day-mode .adventure,
+body.day-mode .hint-box {
+    background: #ffffff85;
+    border-color: #ffffff;
+}
+
+body.day-mode .adventure h2 {
+    color: #42335d;
+}
+
+body.day-mode .collect-star {
+    background: #ffffffb0;
+    border-color: #dfcfee;
+}
+
+body.day-mode .star-counter {
+    color: #55436f;
+}
+
+body.day-mode .hint-box p {
+    color: #75658e;
+}
+
+body.day-mode .treasure {
+    background: #ffffffb0;
+    border-color: #edb5d6;
+}
+
+body.day-mode .treasure p {
+    color: #75658e;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 800px) {
+
+    .hero {
+        padding-top: 45px;
+    }
+
+    .adventure,
+    .hint-box {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    footer {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .navbar {
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 23px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 40px 18px;
+    }
+
+    #secret404 {
+        font-size: 115px;
+        letter-spacing: -5px;
+    }
+
+    .error-content h2 {
+        font-size: 26px;
+    }
+
+    .error-description {
+        font-size: 14px;
+    }
+
+    .adventure {
+        padding: 28px 16px;
+    }
+
+    .adventure h2 {
+        font-size: 24px;
+    }
+
+    .star-field {
+        gap: 12px;
+    }
+
+    .collect-star {
+        width: 65px;
+        height: 65px;
+        font-size: 30px;
+    }
+
+    .hint-box {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
